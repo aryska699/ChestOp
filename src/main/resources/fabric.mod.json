@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "visualscanner",
+  "version": "${version}",
+  "name": "Visual Scanner",
+  "description": "Client-side visual helper for locating storage blocks.",
+  "authors": ["TrainerDev"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pvptrainer.VisualScannerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+} 
